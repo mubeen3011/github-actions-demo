@@ -10,3 +10,9 @@ jobs:
     steps:
       - name: Print Message
         run: echo "Hello Mubeen"
+
+      - name: Show Current Directory
+        run: pwd
+
+      - name: List Files
+        run: ls
