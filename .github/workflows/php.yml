@@ -15,7 +15,8 @@ jobs:
 
       - name: Setup PHP
         uses: shivammathur/setup-php@v2
-        with:php-version: '8.2'
+        with:
+          php-version: '8.2'
 
       - name: Run PHP File
-        run: php index.php  
+        run: php index.php
