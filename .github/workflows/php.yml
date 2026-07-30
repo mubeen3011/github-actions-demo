@@ -2,9 +2,11 @@ name: PHP CI
 
 on:
   push:
+    branches:
+      - master
 
 jobs:
-  hello:
+  test:
     runs-on: ubuntu-latest
 
     steps:
@@ -14,8 +16,5 @@ jobs:
       - name: Print Message
         run: echo "Hello Mubeen"
 
-      - name: Show Current Directory
-        run: pwd
-
-      - name: List Files
-        run: ls -la
+      - name: This Step Will Fail
+        run: exit 1
